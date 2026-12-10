@@ -6,6 +6,17 @@ and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.5.4] — 2026-12-10
+
+### Summary
+
+Token checks are rate limited in every state, and a new configuration check flags tokens that look hand-made rather than generated.
+
+### Changed
+
+- Requires `yorvolabs/canary` ^1.5.4: token checks are rate limited in every state (see the core changelog).
+- The configuration checks (`/diag/config`, admin dashboard) include the new core `token_strength` check. The placeholder tokens from `.env.example` and other hand-made tokens make it fail; replace them with generated ones.
+
 ## [1.5.3] — 2026-12-10
 
 ### Summary
